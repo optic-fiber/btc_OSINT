@@ -1,0 +1,3 @@
+# Nur aiohttp + beautifulsoup4 benoetigt
+aiohttp>=3.9.5
+beautifulsoup4>=4.12.3
