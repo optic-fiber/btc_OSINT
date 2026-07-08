@@ -4,7 +4,7 @@
 A forensic OSINT tool for analyzing Bitcoin addresses. It queries 17+ public data sources in parallel, correlates the results, and produces a structured Markdown and HTML report including a risk score, transaction graph, and identity correlation.
 
 ```
-python btc_osint.py 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+python btc_osint.py 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa(is not mine!!!!!!!!)
 ```
 
 ---
