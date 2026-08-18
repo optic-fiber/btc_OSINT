@@ -99,4 +99,4 @@ This tool was largely built with AI assistance ("vibe coded"). Concretely, that 
 - Use at your own risk. No claim is made to completeness, correctness, or legal soundness of the results (see the Legal section above).
 - Bugs, misclassified risk scores, or incorrect handling of individual APIs are likely. Issues and pull requests are welcome.
 
-I'm stating this openly because I'd rather be upfront about the tool's origin and maturity than give the impression of a finished, audited product.
+I'm stating this openly because I'd rather be upfront about the tool's origin and maturity than give the impression of a finished, audited product. :) 
