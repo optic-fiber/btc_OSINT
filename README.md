@@ -27,7 +27,7 @@ python btc_osint.py <btc_address>
 ## Installation
 
 ```bash
-git clone https://github.com/optic-fiber/btc-osint-tool.git
+git clone https://github.com/optic-fiber/btc_osint-tool.git
 cd btc-osint-tool
 pip install -r requirements.txt
 ```
